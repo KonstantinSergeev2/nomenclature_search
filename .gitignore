@@ -1,0 +1,15 @@
+/.venv/
+/.vscode/
+__pycache__/
+
+# Локальные таблицы и прогоны оценки
+/data/*
+!/data/catalog_demo.csv
+/review/
+/results/
+/docs/operations.md
+
+# В публичной версии используется только итоговая модель
+/models/*
+!/models/e5-pipes-v1/
+/models/e5-pipes-v1/README.md
